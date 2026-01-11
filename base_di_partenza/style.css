@@ -242,6 +242,7 @@
 
 .right {
   width: 35%;
+  max-width: 320px;
   position: sticky;
   top: 100px;
 }
@@ -249,31 +250,38 @@
 .right h3 {
   font-size: 14px;
   margin-bottom: 16px;
+  color: #6f6f6f;
 }
 
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 32px;
+  gap: 12px;
+  justify-content: flex-start;
 }
 
 .tags span {
   border: 1px solid #e5e5e5;
-  padding: 6px 12px;
-
+  padding: 8px 16px;
   font-size: 13px;
   cursor: pointer;
+  min-width: 120px;
+  text-align: center;
 }
 
 .right-footer {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 12px 24px;
+  max-width: 300px;
   font-size: 13px;
   color: #6b6b6b;
+  border-top: 1px solid #e5e5e5;
+  padding-top: 30px;
+  color: #6f6f6f;
 }
 
 .right-footer a {
   text-decoration: none;
+  color: #6f6f6f;
 }
